@@ -55,7 +55,7 @@ config.json in den Ordner /home/.homebrige kopieren
 `homebridge`
 
 
-**Autostartskript: **
+**Autostartskript:**
 
 `sudo nano /etc/init.d/homebridge`
 
