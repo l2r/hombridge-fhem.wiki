@@ -22,6 +22,15 @@ Node Version Checken (5.0.0):
 
 `node -v`
 
+Noe installieren, falls nötig:
+
+Raspberry Pi 2 Model B
+
+`wget https://nodejs.org/dist/v5.0.0/node-v5.0.0-linux-armv7l.tar.gz
+tar -xzf node-v5.0.0-linux-armv7l.tar.gz 
+cd node-v5.0.0-linux-armv7l.tar.gz 
+sudo cp -R * /usr/local/`
+
 Install Avahi
 
 `sudo apt-get install libavahi-compat-libdnssd-dev`
@@ -52,17 +61,17 @@ Autostartskript:
 
 dort den inhalt vom homebridge-file einfügen
 
-`sudo chmod 755 /etc/init.d/homebridge `
-`sudo update-rc.d homebridge defaults`
+`sudo chmod 755 /etc/init.d/homebridge 
+sudo update-rc.d homebridge defaults`
 
 danach startet homebridge automatisch. Folgende Kommandos stehen zur Verfügung: 
 
-`sudo /etc/init.d/homebridge start `
-`sudo /etc/init.d/homebridge stop `
-`sudo /etc/init.d/homebridge status `
-`sudo /etc/init.d/homebridge restart`
+`sudo /etc/init.d/homebridge start 
+sudo /etc/init.d/homebridge stop 
+sudo /etc/init.d/homebridge status 
+sudo /etc/init.d/homebridge restart`
 
 Logs:
 
-`tail -f /var/log/homebridge.log `
-`tail -f /var/log/homebridge.err`
+`tail -f /var/log/homebridge.log 
+tail -f /var/log/homebridge.err`
