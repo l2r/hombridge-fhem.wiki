@@ -46,7 +46,7 @@ Raspberry Pi 2 Model B:
 
 **Shim von Justme-1968 installieren:**
 
-`npm install -g https://github.com/justme-1968/homebridge-fhem.git`
+`npm install -g homebridge-fhem`
 
 config.json in den Ordner /home/.homebrige kopieren
 
