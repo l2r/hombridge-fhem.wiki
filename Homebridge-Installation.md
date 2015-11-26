@@ -75,3 +75,7 @@ Logs:
 
 `tail -f /var/log/homebridge.log`    
 `tail -f /var/log/homebridge.err`
+
+**Update:**
+
+`npm update`
