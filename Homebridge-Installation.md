@@ -78,4 +78,4 @@ Logs:
 
 **Update:**
 
-`npm update`
+`npm update -g`
