@@ -61,8 +61,8 @@ config.json in den Ordner /home/.homebrige kopieren
 
 dort den inhalt vom homebridge-file einfügen
 
-`sudo chmod 755 /etc/init.d/homebridge    
-sudo update-rc.d homebridge defaults`
+`sudo chmod 755 /etc/init.d/homebridge`
+`sudo update-rc.d homebridge defaults`
 
 danach startet homebridge automatisch. Folgende Kommandos stehen zur Verfügung: 
 
