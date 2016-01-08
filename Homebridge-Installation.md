@@ -82,4 +82,4 @@ Logs:
 
 Wenn nur Homebridge geupdatet werden soll:
 
-`npm update-g homebridge-fhem`
+`npm update -g homebridge-fhem`
