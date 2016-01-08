@@ -79,3 +79,7 @@ Logs:
 **Update:**
 
 `npm update -g`
+
+Wenn nur Homebridge geupdatet werden soll:
+
+`npm update-g homebridge-fhem`
