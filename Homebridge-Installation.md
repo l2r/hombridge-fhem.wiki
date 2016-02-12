@@ -28,7 +28,7 @@ Raspberry Pi 2 Model B:
 
 `wget https://nodejs.org/dist/v5.0.0/node-v5.0.0-linux-armv7l.tar.gz`    
 `tar -xzf node-v5.0.0-linux-armv7l.tar.gz `    
-`cd node-v5.0.0-linux-armv7l.tar.gz `    
+`cd node-v5.0.0-linux-armv7l `    
 `sudo cp -R * /usr/local/`   
 
 **Avahi installieren**
@@ -46,7 +46,7 @@ Raspberry Pi 2 Model B:
 
 **Shim von Justme-1968 installieren:**
 
-`npm install -g homebridge-fhem`
+`npm install -g homebridge-fhem` (evtl mit sudo)
 
 config.json in den Ordner /home/.homebrige kopieren
 
